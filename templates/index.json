@@ -281,7 +281,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>Black Friday, Reclined.</h1>",
+                "text": "<h1>Thankful for Stretchy Waistbands.</h1>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -307,7 +307,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>Prices Down. Feet Up.</strong></p><p>26% off sitewide. Our biggest sale of the year, with savings already applied. Put the money you saved toward ordering in.</p>",
+                "text": "<p>Happy Thanksgiving from Jambys.&nbsp;<br/>Loosen up after that third plate, and save 26% sitewide while the sale’s still on.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "center",
@@ -397,7 +397,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/Hero_Image_e540e1cd-71a9-40ed-bde8-31a4594aeb40.jpg",
+                "image": "shopify://shop_images/Hero_Image_000c4329-408e-4964-8b59-8f915bd0e0f6.jpg",
                 "link": "",
                 "image_ratio": "adapt",
                 "width": "fill",
