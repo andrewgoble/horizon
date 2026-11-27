@@ -125,11 +125,6 @@
         "disabled": false,
         "settings": {}
       },
-      "15685250022964305326": {
-        "type": "shopify://apps/elevar-conversion-tracking/blocks/dataLayerEmbed/bc30ab68-b15c-4311-811f-8ef485877ad6",
-        "disabled": false,
-        "settings": {}
-      },
       "855628211100114053": {
         "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
         "disabled": false,
@@ -554,7 +549,7 @@
       },
       "scheme-1eaaf9ef-65e7-4ca6-8607-57715fdb3e61": {
         "settings": {
-          "background": "#ffae34",
+          "background": "#4D66FF",
           "foreground_heading": "#36409a",
           "foreground": "#fafafa",
           "primary": "#36409a",
