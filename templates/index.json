@@ -281,7 +281,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>Thankful for Stretchy Waistbands.</h1>",
+                "text": "<h1>The One Monday Staying In Bed Is Productive.</h1>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -307,7 +307,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Happy Thanksgiving from Jambys.&nbsp;<br/>Loosen up after that third plate, and save 26% sitewide while the sale’s still on.</p>",
+                "text": "<p>Cyber Monday is here: 26% off sitewide, and it's the last deal of the year. Shop it from bed, obviously.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "center",
@@ -397,7 +397,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/Hero_Image_000c4329-408e-4964-8b59-8f915bd0e0f6.jpg",
+                "image": "shopify://shop_images/Hero_Image.png",
                 "link": "",
                 "image_ratio": "adapt",
                 "width": "fill",
