@@ -29,7 +29,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "&nbsp;<strong>26% OFF SITEWIDE. WE HANDLED THE CODE. YOU HANDLE THE REMOTE.</strong>",
+            "text": "<strong>I was going to turn off the discounts. Then I put on Jambys. You understand - </strong>Jack, Cofounder&nbsp;",
             "link": "https://www.jambys.com/collections/all-products",
             "desktop_font": "var(--font-body--family)",
             "desktop_font_size": "1rem",
