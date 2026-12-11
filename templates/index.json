@@ -281,7 +281,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h1>The One Monday Staying In Bed Is Productive.</h1>",
+                "text": "<h1>The Tree Has a Deadline.</h1>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -307,7 +307,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Cyber Monday is here: 26% off sitewide, and it's the last deal of the year. Shop it from bed, obviously.</p>",
+                "text": "<p>Order by December 15th for expected Christmas delivery on eligible items. Give them something they'll change into before the wrapping paper is cleared.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "center",
@@ -397,7 +397,7 @@
               "type": "image",
               "name": "t:names.image",
               "settings": {
-                "image": "shopify://shop_images/Hero_Image.png",
+                "image": "shopify://shop_images/Hero_Image_57032452-d29a-45cb-b5d7-8f08f189b710.png",
                 "link": "",
                 "image_ratio": "adapt",
                 "width": "fill",
