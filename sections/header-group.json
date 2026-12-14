@@ -15,7 +15,7 @@
       "type": "custom-liquid",
       "name": "t:names.custom_liquid",
       "settings": {
-        "custom_liquid": "<a href=\"/collections/bestsellers\" style=\"display:block;text-decoration:none;color:inherit;\">\n  <div id=\"jt-countdown\" style=\"background:#4D66FF;color:#FAFAFA;font-family:'Sofia Pro',sans-serif;font-weight:700;font-size:clamp(20px,3vw,32px);text-align:center;padding:18px 12px;font-variant-numeric:tabular-nums;cursor:pointer;\">\n    Cyber Monday ends in <span id=\"jt-text\"></span>\n  </div>\n</a>\n<script>\n(function () {\n  var end = new Date('2026-12-01T00:00:00-08:00').getTime(); // midnight PT tonight\n  var box = document.getElementById('jt-countdown');\n  var link = box.parentNode;\n  var el = document.getElementById('jt-text');\n  function pad(n) { return String(n).padStart(2, '0'); }\n  function tick() {\n    var s = Math.floor((end - Date.now()) / 1000);\n    if (s <= 0) { link.style.display = 'none'; return; }\n    var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;\n    el.textContent = pad(h) + ':' + pad(m) + ':' + pad(sec);\n    setTimeout(tick, 1000);\n  }\n  tick();\n})();\n</script>",
+        "custom_liquid": "<a href=\"/collections/bestsellers\" style=\"display:block;text-decoration:none;color:inherit;\">\n  <div id=\"jt-countdown\" style=\"background:#4D66FF;color:#FAFAFA;font-family:'Sofia Pro',sans-serif;text-align:center;padding:18px 16px;font-variant-numeric:tabular-nums;cursor:pointer;\">\n    <div style=\"font-weight:600;font-size:14pt;line-height:1.25;margin-bottom:4px;\">Order by December 15th for expected Christmas delivery on eligible items.</div>\n    <div style=\"font-weight:700;font-size:clamp(22px,3.5vw,36px);line-height:1.1;\">Ends in <span id=\"jt-text\"></span></div>\n  </div>\n</a>\n<script>\n(function () {\n  var end = new Date('2026-12-15T23:59:59-08:00').getTime(); // Dec 15, 23:59:59 PST\n  var box = document.getElementById('jt-countdown');\n  var link = box.parentNode;\n  var el = document.getElementById('jt-text');\n  function tick() {\n    var s = Math.floor((end - Date.now()) / 1000);\n    if (s <= 0) { link.style.display = 'none'; return; }\n    var d = Math.floor(s / 86400),\n        h = Math.floor(s % 86400 / 3600),\n        m = Math.floor(s % 3600 / 60);\n    el.textContent = d + 'd ' + h + 'h ' + m + 'm';\n    setTimeout(tick, 1000);\n  }\n  tick();\n})();\n</script>",
         "color_scheme": "scheme-1eaaf9ef-65e7-4ca6-8607-57715fdb3e61",
         "section_width": "page-width",
         "padding-block-start": 0,
@@ -39,7 +39,7 @@
             "mobile_font": "var(--font-body--family)",
             "mobile_font_size": "0.875rem",
             "mobile_weight": "",
-            "mobile_letter_spacing": "tight",
+            "mobile_letter_spacing": "normal",
             "mobile_case": "none"
           },
           "blocks": {}
@@ -51,7 +51,7 @@
       "name": "t:names.announcement_bar",
       "settings": {
         "speed": 3,
-        "section_width": "page-width",
+        "section_width": "full-width",
         "color_scheme": "scheme-1eaaf9ef-65e7-4ca6-8607-57715fdb3e61",
         "divider_width": 0,
         "padding-block-start": 10,
