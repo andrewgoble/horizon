@@ -29,7 +29,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "<strong>I was going to turn off the discounts. Then I put on Jambys. You understand - </strong>Jack, Cofounder&nbsp;",
+            "text": "<strong>Happy Holidays - from team Jambys</strong>",
             "link": "https://www.jambys.com/collections/all-products",
             "desktop_font": "var(--font-body--family)",
             "desktop_font_size": "1rem",
